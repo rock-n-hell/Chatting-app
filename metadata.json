@@ -1,0 +1,6 @@
+{
+  "name": "Relay",
+  "description": "Simple username-and-password messaging app for sharing messages, images, and videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
